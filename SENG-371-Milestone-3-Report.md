@@ -14,10 +14,14 @@ Upon reviewing the issues found in the original repo, we came upon a request to 
 
 The original plan for the feature request 
 
-Josh then implemented an additional JS function within a file called download.js which extracts the data from our HTML element table and formatted the data in such a way that it could be downloaded as a csv file.  
+Josh then implemented an additional JS function within a file called download.js which extracts the data from our HTML element table and formatted the data in such a way that it could be downloaded as a csv file.   
+
+## Issue #4 Containerization ## 
+ 
+![image](https://user-images.githubusercontent.com/44540913/163518325-2ddd43d4-7cd9-4d19-849b-b274f3d8053f.png) 
 
 # Work Log #  
 
-The team work log for this milestone is shown below. Overall everyone contributed their fair share of work and no team work issues occured while working on this milestone.
+The team work log for this milestone is shown below. Overall everyone contributed their fair share of work and no team work issues occured while working on this milestone. 
 
-![image](https://user-images.githubusercontent.com/44540913/163517212-92433d05-7149-4c8b-bb56-b361c58dc9d2.png)
+![image](https://user-images.githubusercontent.com/44540913/163518380-86ea3593-29c5-454a-a8ae-6daf449e3403.png)
