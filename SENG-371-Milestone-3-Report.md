@@ -12,16 +12,36 @@ Upon reviewing the issues found in the original repo, we came upon a request to 
 
 ![image](https://user-images.githubusercontent.com/44540913/163516408-23e28adf-303b-45d7-8e50-2789d5d0d1f0.png)  
 
-The original plan for the feature request 
+The original plan for the feature request was to create a function which would send a request to our backend services for the most recent COVID-19 data. During the process of implementation Josh noticed that the data is simply accessible via our HTML table element. Josh then implemented an additional JS function within a file called download.js which extracts the data from our HTML table and formatted the data in such a way that it could be downloaded as a csv file.  
 
-Josh then implemented an additional JS function within a file called download.js which extracts the data from our HTML element table and formatted the data in such a way that it could be downloaded as a csv file.   
+### Testing of Issue #2 ### 
+Josh researched how one could automate a test which would verify that when someone clicks the download button that they get a csv file which contains all the relevant data. Unfortunately Josh couldn't find a direct way of doing this so we had to rely on manual testing. This is something if we had more time we would have liked to improve on since manual testing should me kept to a minimum and we would like to automate most of our tests. The image below shows the csv file that is downloaded onto a users computer when they click the download button to verify that we performed an manual test. 
 
-## Issue #4 Containerization ## 
+![image](https://user-images.githubusercontent.com/44540913/163692799-3c0252dc-7a49-41c0-89a2-ff3369422f1c.png) 
+
+## Issue #4 Containerization ##  
+Assignee: Edra (with some help from Jakob) 
  
-![image](https://user-images.githubusercontent.com/44540913/163518325-2ddd43d4-7cd9-4d19-849b-b274f3d8053f.png) 
+![image](https://user-images.githubusercontent.com/44540913/163518325-2ddd43d4-7cd9-4d19-849b-b274f3d8053f.png)  
+
+Containerization was not on the original repo's issue board however we decided to implement docker containerization as a result of a bug we experienced while attempting to first run the web-based dashboard. Edra who has Python 3.10 on his local (macOS) machine noticed he couldn't properly start up the web service due to some dependencies on older Python versions, namely Python 3.8. Jakob and Josh did not run into such issues as they ran the web service on a Linux environment who's default Python version was 3.8. A screen shot of the error messages Edra received while attempting to run the dashboard is shown below. 
+
+![image](https://user-images.githubusercontent.com/44540913/163692936-674cb14d-2621-4c59-a9b3-c8f56cdecd6d.png) 
+
+The team decided that this application needed to be containerized in order to solve the issues Edra was experiencing and we believed it would be appropriate to make this a bug fix/feature implementation in our milestone 3 project since we learned about containerization in class and this would be great opportunity to put on knowledge into practice.  
+
+Our planned implementation was to create a Dockerfile which drew from a base image of Python 3.8 so we can easily install all the dependencies our application has into the container. The final result of our Dockerfile can be seen by the image below: 
+
+![image](https://user-images.githubusercontent.com/44540913/163693046-d27097ea-b828-4e54-a0f1-c850b1f8fdaf.png) 
+
+### Testing of Issue #4 ### 
+The team ran into a similar situation of not knowing how to automate the testing for our bug fix/feature implementation. Since for this issue we are creating a Dockerfile that could run the dashboard we weren't entirely sure of how to implement this as an automated test. Sadly, we had to revert to manual testing in order to verify that our new feature worked properly. The successful result of the docker build can be seen below which verifies our implementation ran correctly. 
+
+ ![image](https://user-images.githubusercontent.com/44540913/163693150-b6f063f0-89b4-4db5-b9e3-276a71b62c3a.png)
+
 
 # Work Log #  
 
-The team work log for this milestone is shown below. Overall everyone contributed their fair share of work and no team work issues occured while working on this milestone. 
+The team work log for this milestone is shown below. Overall everyone contributed their fair share of work and no team work issues occured while working on this milestone.  
 
 ![image](https://user-images.githubusercontent.com/44540913/163518380-86ea3593-29c5-454a-a8ae-6daf449e3403.png)
