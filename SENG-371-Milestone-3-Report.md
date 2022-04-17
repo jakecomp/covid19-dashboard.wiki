@@ -42,12 +42,28 @@ The team ran into a similar situation of not knowing how to automate the testing
 ## Issue #1 Recovered Data Not Population ##  
 Assignee: Jakob 
 
-At the start of this milestone report one may have noticed that the "Recovered" metric reads 0 and the logarithmic graph appears to have one metric that has flattened to 0.  
+At the start of this milestone report one may have noticed that the "Recovered" metric reads 0 and the logarithmic graph appears to have one metric that has dropped to 0.  
 ![image](https://user-images.githubusercontent.com/44540913/163731850-b638305b-eeac-4597-8912-86968d2177b5.png) 
 
 ![image](https://user-images.githubusercontent.com/44540913/163731860-a64f8f20-364e-4e0d-8597-c8578e37ab02.png) 
 
-The goal for this bug fix was to discover why the recovered data was no longer being populated on the front-end UI. Upon further investigation Jakob discovered that the recovery data source that the back-end was pulling was no longer being supported. The data source for the recovery data comes from [John Hopkins University]('https://raw.githubusercontent.com/CSSEGISandData/COVID-19/master/csse_covid_19_data/csse_covid_19_time_series/time_series_covid19_recovered_global.csv')
+The goal for this bug fix was to discover why the recovered data was no longer being populated on the front-end UI. Upon further investigation Jakob discovered that the recovery data source that the back-end was pulling was no longer being supported. The data source for the recovery data comes from John Hopkins University (JHU) which can be found here: 'https://raw.githubusercontent.com/CSSEGISandData/COVID-19/master/csse_covid_19_data/csse_covid_19_time_series/time_series_covid19_recovered_global.csv' 
+
+In the repo JHU explains that due to a lack of sophisticated reporting the "Recovered" data metric was no longer being supported.The team then had to come together and discuss how to move forward with the recovered data no longer available. Jakob first suggested that perhaps one could calculated the recovered metric by simply subtracting the number of deaths from the number of confirmed cases. After some time however, Jakob and the rest of the team agreed this was a crude way to calculate such a metric. After further team discussions and looking at other issues on the original repo's issue tracker, it was decided that we would replace the "Recovered" metric with vaccination metrics. 
+
+In order to create a vaccine metric we first needed to ensure that we could get accurate, and reliable vaccine data that was being updated frequently. Luckily, Jakob found a data source provided by Our World In Data who's repo with all the vaccine data can be seen here: https://github.com/owid/covid-19-data 
+
+The data source Jakob found was verified by the rest of the team members that the data was in fact accurate and reliable. Jakob then went into the back-end and implemented the change in both python and JavaScript. The main changes Jakob had to make was first reading in the vaccine data set, and joining it with the other data that was being pulled in such as confirmed cases and deaths. Jakob implemented the vaccine metrics in 2 main ways:  
+
+1. Fetch the total number of people fully vaccinated to replace the "Recovered" metric on the main header 
+2. Populate the logarithmic plot with number of people becoming fully vaccinated per day 
+
+The final results of replacing the recovered metrics with vaccine metrics can be seen by the images below:  
+
+![image](https://user-images.githubusercontent.com/44540913/163732873-d20c47c7-579c-4ca5-827c-9e9946a361d7.png)
+ 
+![image](https://user-images.githubusercontent.com/44540913/163732888-c6311277-988d-4b40-a671-e7a8d4448dad.png)
+
 
 
 
