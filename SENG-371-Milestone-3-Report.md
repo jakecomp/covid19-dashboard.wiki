@@ -39,7 +39,7 @@ The team ran into a similar situation of not knowing how to automate the testing
 
  ![image](https://user-images.githubusercontent.com/44540913/163693150-b6f063f0-89b4-4db5-b9e3-276a71b62c3a.png) 
 
-## Issue #1 Recovered Data Not Population ##  
+## Issue #1 Recovered Data Not Populating ## 
 Assignee: Jakob 
 
 At the start of this milestone report one may have noticed that the "Recovered" metric reads 0 and the logarithmic graph appears to have one metric that has dropped to 0.  
