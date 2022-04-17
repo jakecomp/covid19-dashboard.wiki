@@ -37,7 +37,18 @@ Our planned implementation was to create a Dockerfile which drew from a base ima
 ### Testing of Issue #4 ### 
 The team ran into a similar situation of not knowing how to automate the testing for our bug fix/feature implementation. Since for this issue we are creating a Dockerfile that could run the dashboard we weren't entirely sure of how to implement this as an automated test. Sadly, we had to revert to manual testing in order to verify that our new feature worked properly. The successful result of the docker build can be seen below which verifies our implementation ran correctly. 
 
- ![image](https://user-images.githubusercontent.com/44540913/163693150-b6f063f0-89b4-4db5-b9e3-276a71b62c3a.png)
+ ![image](https://user-images.githubusercontent.com/44540913/163693150-b6f063f0-89b4-4db5-b9e3-276a71b62c3a.png) 
+
+## Issue #1 Recovered Data Not Population ##  
+Assignee: Jakob 
+
+At the start of this milestone report one may have noticed that the "Recovered" metric reads 0 and the logarithmic graph appears to have one metric that has flattened to 0.  
+![image](https://user-images.githubusercontent.com/44540913/163731850-b638305b-eeac-4597-8912-86968d2177b5.png) 
+
+![image](https://user-images.githubusercontent.com/44540913/163731860-a64f8f20-364e-4e0d-8597-c8578e37ab02.png) 
+
+The goal for this bug fix was to discover why the recovered data was no longer being populated on the front-end UI. Upon further investigation Jakob discovered that the recovery data source that the back-end was pulling was no longer being supported. The data source for the recovery data comes from [John Hopkins University]('https://raw.githubusercontent.com/CSSEGISandData/COVID-19/master/csse_covid_19_data/csse_covid_19_time_series/time_series_covid19_recovered_global.csv')
+
 
 
 # Work Log #  
