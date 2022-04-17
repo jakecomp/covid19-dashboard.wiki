@@ -62,13 +62,41 @@ The final results of replacing the recovered metrics with vaccine metrics can be
 
 ![image](https://user-images.githubusercontent.com/44540913/163732873-d20c47c7-579c-4ca5-827c-9e9946a361d7.png)
  
-![image](https://user-images.githubusercontent.com/44540913/163732888-c6311277-988d-4b40-a671-e7a8d4448dad.png)
+![image](https://user-images.githubusercontent.com/44540913/163732888-c6311277-988d-4b40-a671-e7a8d4448dad.png) 
 
+### Testing of Issue #1 ### 
+Jakob created 4 tests within tests.py file under the processdata directory. These cover the following test cases: 
 
+1. Test if the vaccine data source still exists 
+2. Test that proper data cleaning is done while performing vaccine metric calculations 
+3. Test that the calculated number of fully vaccinated people does not exceed the earths population and is greater than 0 
+4. Test that our vaccine data has been updated within the past week 
 
+Test #3 is shown by the image below to provide an example 
+![image](https://user-images.githubusercontent.com/44540913/163733117-1066db43-5f39-4409-8d2c-fe345e25443f.png)
+
+The overall purpose of these tests where to ensure that the way we are constructing vaccine our metrics is correct and that we have data to properly create these metrics. Test 1 and 2 particularly are designed to catch a when our vaccine data is no longer being provided (as what happened to the original recovery metrics). 
+
+A screenshot of the successful run of all 4 tests is shown below (please note it shows 6 tests as one test case used multiple asserts):
+![image](https://user-images.githubusercontent.com/44540913/163733302-d1fbb6b0-508a-4649-91e1-537254a0e539.png) 
+
+## Issue #3 Replace Bubble Map with Heat Map ##  
+Intended Assignee: Edra
+Originally the team wanted to fix a bug where the bubbles present on the world map made it difficult to actually see the map. The plan was to replace the bubble map with a heat map. This issue was placed on the back burner however once Edra began experiencing difficulty running the application on his machine. The team seemed it fit that Edra work on creating a Dockerfile in order to containerize the application and only come back to this issue if Edra had time to do so. 
+
+Given the time constraints of this assignment, and external forces such as final exams, the team and Edra where not able to finish this issue however we wanted to make note of it in this milestone report. 
+
+# Conclusion # 
+In conclusion the team made 3 bug fixes/feature implementations 
+
+1. Josh made a button that when clicked downloaded the most recent global COVID-19 data as a csv file 
+2. Edra created a Dockerfile which containerized the entire application making it much easier to run
+3. Jakob replaced the unsupported recovery metrics with vaccine metrics 
+
+The team had a great time working on this milestone, and while we faced many unexpected challenges we are happy with the net outcome.
 
 # Work Log #  
 
-The team work log for this milestone is shown below. Overall everyone contributed their fair share of work and no team work issues occured while working on this milestone.  
+The team work log for this milestone is shown below. Overall everyone contributed their fair share of work and no team work issues occurred while working on this milestone.  
 
 ![image](https://user-images.githubusercontent.com/44540913/163518380-86ea3593-29c5-454a-a8ae-6daf449e3403.png)
