@@ -82,6 +82,7 @@ A screenshot of the successful run of all 4 tests is shown below (please note it
 
 ## Issue #3 Replace Bubble Map with Heat Map ##  
 Intended Assignee: Edra
+
 Originally the team wanted to fix a bug where the bubbles present on the world map made it difficult to actually see the map. The plan was to replace the bubble map with a heat map. This issue was placed on the back burner however once Edra began experiencing difficulty running the application on his machine. The team seemed it fit that Edra work on creating a Dockerfile in order to containerize the application and only come back to this issue if Edra had time to do so. 
 
 Given the time constraints of this assignment, and external forces such as final exams, the team and Edra where not able to finish this issue however we wanted to make note of it in this milestone report. 
