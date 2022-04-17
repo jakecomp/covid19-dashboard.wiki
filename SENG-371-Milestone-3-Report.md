@@ -6,7 +6,7 @@ The covid19-dashboard repo is interactive web based dashboard which displays ana
 
 ## Issue #2 Make Cases's Table Downloadable ##  
 
-Assignee: Josh Berryman
+Assignee: Josh
 
 Upon reviewing the issues found in the original repo, we came upon a request to make our cases table downloadable. The overall idea was to be able a button located on the dashboard which allowed users to download the most recent global dataset for COVID-19.  
 
